@@ -834,4 +834,3 @@
       <div class="table-row">
         <div class="id">#LT-4317</div>
         <div class="route"><i class="fas fa-map-pin"></i> Singapore → Sydney</div>
-
